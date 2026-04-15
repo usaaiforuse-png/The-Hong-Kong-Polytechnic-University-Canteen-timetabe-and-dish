@@ -1,8 +1,4 @@
-# Canteen Management System — Database
-
-A relational database for a campus canteen management system, originally built as a coursework project for **SEHH2240 Database Systems** at HKCC.
-
-The schema and sample data are provided in three formats:
+The schema and data are provided in three formats:
 
 - 📊 **Excel workbook** — one sheet per table, easiest for browsing
 - 📄 **CSV files** — one per table, easiest for diffing on GitHub and importing into any tool
@@ -70,7 +66,3 @@ The `Admin` and `SystemLog` tables have been anonymized — all real names remov
 ## 📜 License
 
 Released under the [MIT License](LICENSE). Dish names and pricing are illustrative only.
-
-## 📚 Course context
-
-Developed for SEHH2240 (Database Systems) at HKCC. The project covered ERD design in Crow's Foot notation, normalization to 3NF, and Oracle / MS Access syntax differences.

@@ -1,0 +1,2 @@
+LogID,AdminID,ActionType,TableName,ActionTime,Description
+1,1,"LOGIN","Admin","2026-01-01 09:00:00","Sample log entry"

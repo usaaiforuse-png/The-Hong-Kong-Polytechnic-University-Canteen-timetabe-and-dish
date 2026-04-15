@@ -1,0 +1,4 @@
+AdminID,Username,PasswordHash,FullName
+1,"admin01","REPLACE_WITH_HASHED_PASSWORD","Admin One"
+2,"admin02","REPLACE_WITH_HASHED_PASSWORD","Admin Two"
+3,"admin03","REPLACE_WITH_HASHED_PASSWORD","Admin Three"
